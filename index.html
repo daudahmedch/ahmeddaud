@@ -421,15 +421,15 @@ footer{border-top:1px solid var(--border2);padding:2rem 4rem;display:flex;justif
         </a>
       </div>
     </div>
-    <div class="form reveal">
+    <form class="form reveal" action="https://formspree.io/f/xaqkjaae" method="POST">
       <div class="form-row">
-        <div class="field"><label>Name</label><input type="text" placeholder="Your name"/></div>
-        <div class="field"><label>Email</label><input type="email" placeholder="you@email.com"/></div>
+        <div class="field"><label>Name</label><input type="text" name="name" placeholder="Your name" required/></div>
+        <div class="field"><label>Email</label><input type="email" name="email" placeholder="you@email.com" required/></div>
       </div>
-      <div class="field"><label>Subject</label><input type="text" placeholder="Website, GHL setup, AI tool..."/></div>
-      <div class="field"><label>Message</label><textarea rows="4" placeholder="Tell me about your project..."></textarea></div>
-      <button class="btn btn-primary" style="align-self:flex-start;margin-top:0.25rem">Send Message →</button>
-    </div>
+      <div class="field"><label>Subject</label><input type="text" name="subject" placeholder="Website, GHL setup, AI tool..."/></div>
+      <div class="field"><label>Message</label><textarea rows="4" name="message" placeholder="Tell me about your project..." required></textarea></div>
+      <button type="submit" class="btn btn-primary" style="align-self:flex-start;margin-top:0.25rem">Send Message →</button>
+    </form>
   </div>
 </section>
 
